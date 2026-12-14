@@ -6,11 +6,9 @@
 Building automated, observable, and security-first cloud infrastructure with **AWS**, **Terraform**, **Kubernetes**, **Helm**, and **GitOps (Argo CD)**.
 
 [![GitHub](https://img.shields.io/badge/GitHub-selfzet812-181717?style=flat-square&logo=github)](https://github.com/selfzet812)
-<!-- Optional: uncomment and paste your links below
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
-[![Telegram](https://img.shields.io/badge/Telegram-Contact-26A5E4?style=flat-square&logo=telegram&logoColor=white)](https://t.me/YOUR_HANDLE)
-[![Credly](https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/YOUR_CREDLY)
--->
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ilya_Horobets-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ilya-horobets-0329b43b7)
+[![Credly](https://img.shields.io/badge/Credly-Verified_Badges-FF6B00?style=flat-square&logo=credly&logoColor=white)](https://www.credly.com/users/illia-horobets.676cdc67)
+[![Email](https://img.shields.io/badge/Email-horobetsillia2005@gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:horobetsillia2005@gmail.com)
 
 </div>
 
@@ -18,12 +16,11 @@ Building automated, observable, and security-first cloud infrastructure with **A
 
 ## 🏆 Industry Certifications
 
-<!-- Tip: Replace the href links below with your personal Credly verification URLs -->
 <div align="center">
   <table>
     <tr>
       <td align="center" width="320">
-        <a href="https://www.credly.com/org/amazon-web-services/badge/aws-certified-cloud-practitioner">
+        <a href="https://www.credly.com/users/illia-horobets.676cdc67">
           <img src="https://images.credly.com/images/00634f82-b07f-4bbd-a6bb-53de397fc3a6/image.png" width="125" alt="AWS Certified Cloud Practitioner (CLF-C02)" />
         </a>
         <br />
@@ -32,7 +29,7 @@ Building automated, observable, and security-first cloud infrastructure with **A
         <sub>Exam Code: <code>CLF-C02</code> · Amazon Web Services</sub>
       </td>
       <td align="center" width="320">
-        <a href="https://www.credly.com/org/hashicorp/badge/hashicorp-certified-terraform-associate-004">
+        <a href="https://www.credly.com/users/illia-horobets.676cdc67">
           <img src="https://images.credly.com/images/6f614b71-3f2e-488e-8b29-71e90d4dbf80/linkedin_thumb_blob" width="125" alt="HashiCorp Certified: Terraform Associate (004)" />
         </a>
         <br />
